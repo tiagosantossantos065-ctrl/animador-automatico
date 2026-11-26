@@ -1,6 +1,6 @@
 {
- "quando": "2026-11-26T21:51:19",
+ "quando": "2026-11-26T22:02:30",
  "google": "ok",
- "cloudflare": "erro: HTTP 403: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\",\"documentation_url\":\"https://developers.cloudflare.com/api/resources/ai/subresources/models/methods/list\"}],\"messages\":[],\"result\":null}\n",
+ "cloudflare": "erro: HTTP 400: {\"success\":false,\"errors\":[{\"code\":9106,\"message\":\"Authentication failed (status: 400)\"}],\"messages\":[],\"result\":null}\n",
  "instagram": "faltando"
 }
